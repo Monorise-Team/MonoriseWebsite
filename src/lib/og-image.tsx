@@ -1,11 +1,11 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 
 export const ogSize = { width: 1200, height: 630 };
 
-/** Znak Monorise jako statyczny SVG (ten sam kształt co w brand-mark.tsx). */
-const markSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none"><defs><linearGradient id="m" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6366f1"/><stop offset=".55" stop-color="#c084fc"/><stop offset="1" stop-color="#fbbf24"/></linearGradient><radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fde68a"/><stop offset=".6" stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs><rect x="1" y="1" width="126" height="126" rx="30" fill="#0c0e1d" stroke="url(#m)" stroke-width="1.6"/><circle cx="64" cy="58" r="34" fill="url(#s)" opacity=".35"/><circle cx="64" cy="56" r="13" fill="url(#s)"/><rect x="18" y="74" width="92" height="40" fill="#0c0e1d"/><path d="M22 100V52l42 32 42-32v48" stroke="url(#m)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 108h68" stroke="#2e3350" stroke-width="3" stroke-linecap="round"/></svg>`;
-
-const markDataUri = `data:image/svg+xml;base64,${Buffer.from(markSvg).toString("base64")}`;
+const markSvg = readFileSync(path.join(process.cwd(), "public", "icons", "monorise", "monorise.svg"));
+const markDataUri = `data:image/svg+xml;base64,${markSvg.toString("base64")}`;
 
 /** Obraz do udostępniania linku. Teksty bez polskich znaków, bo domyślna czcionka obrazu ich nie ma. */
 export function renderOgImage(eyebrow: string, tagline: string) {

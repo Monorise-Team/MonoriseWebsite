@@ -92,41 +92,11 @@
   }
 }
 
-@keyframes sun-rise {
-  0%,
-  100% {
-    transform: translateY(5px);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
-}
-
-@keyframes halo {
-  0%,
-  100% {
-    opacity: 0.5;
-  }
-  50% {
-    opacity: 1;
-  }
-}
-
 /* Ruch tylko wtedy, gdy użytkownik go nie wyłączył. Bez JavaScriptu treść jest zawsze widoczna. */
 @media (prefers-reduced-motion: no-preference) {
   .hero-in {
     animation: hero-in 0.9s var(--ease-out-expo) both;
     animation-delay: var(--delay, 0ms);
-  }
-
-  .mark-sun {
-    animation: sun-rise 6s ease-in-out infinite;
-    transform-box: fill-box;
-    transform-origin: center;
-  }
-
-  .mark-halo {
-    animation: halo 6s ease-in-out infinite;
   }
 
   .js [data-reveal] {

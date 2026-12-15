@@ -12,7 +12,7 @@ export function SiteFooter({ dict }: { dict: Dictionary }) {
     <footer className="border-t border-line/60">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 text-sm text-muted sm:px-8 md:flex-row md:items-center md:justify-between">
         <div className="flex items-center gap-3">
-          <BrandMark idPrefix="footer" className="size-7" />
+          <BrandMark className="size-7" />
           <p>
             © {year} {footer.rights}
           </p>

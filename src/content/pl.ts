@@ -38,7 +38,7 @@ export const pl: Dictionary = {
     titleStart: "Web i desktop,",
     titleHighlight: "od pomysłu do wdrożenia.",
     lead: "Aplikacje webowe, desktopowe i API dla firm. Prowadzimy projekt od pierwszej rozmowy po wydanie i dalszy rozwój.",
-    markLabel: "Znak Monorise: słońce wschodzące nad grzbietem w kształcie litery M",
+    markLabel: "Znak Monorise",
   },
   services: {
     title: "Oprogramowanie, z którego firmy korzystają codziennie",
@@ -86,27 +86,32 @@ export const pl: Dictionary = {
     platformsLabel: "Platformy",
     items: [
       {
+        slug: "timotime",
         name: "TimoTime",
         body: "Ewidencja i rozliczanie czasu pracy: start i stop, przerwy, zatwierdzanie godzin i raporty dla zespołów.",
         platforms: ["Web"],
         featured: true,
       },
       {
+        slug: "kivotasks",
         name: "KivoTasks",
         body: "Zadania i projekty zespołów: tablice, terminy, komentarze i postępy.",
         platforms: ["Web"],
       },
       {
+        slug: "hirahr",
         name: "HiraHR",
         body: "Kadry: profile pracowników, dokumenty, urlopy i nieobecności.",
         platforms: ["Web"],
       },
       {
+        slug: "fynrafinance",
         name: "FynraFinance",
         body: "Finanse firmy: wydatki, przychody, budżety i raporty według działów.",
         platforms: ["Web", "Komputery", "Telefony"],
       },
       {
+        slug: "avenmail",
         name: "AvenMail",
         body: "Klient poczty firmowej na komputery i telefony, połączony z pocztą, której już używasz.",
         platforms: ["Komputery", "Telefony"],
