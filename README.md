@@ -19,6 +19,10 @@ pnpm dev        # http://localhost:3000
 pnpm check      # formatowanie, lint, typy, build
 ```
 
+## Ikony
+
+Znaki marki i ikony produktów pochodzą z repozytorium MonoriseAssets. Kopiuje je polecenie `pnpm icons:sync` (z opcjonalną ścieżką do lokalnego katalogu `icons/`), więc nie edytuj ręcznie plików w `public/icons/` ani `src/app/icon.svg`. Podgląd wszystkich ikon jest pod adresem https://monorise-team.github.io/monorise-assets/. Workflow `sync-icons.yml` robi to codziennie sam: po zmianie w MonoriseAssets otwiera i scala pull request na `dev`.
+
 ## Wdrożenia
 
 Wdrożenia działają na Vercel według zasad z ADR-0097:

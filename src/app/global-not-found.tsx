@@ -15,7 +15,7 @@ export default function GlobalNotFound() {
     <Document lang="pl">
       <main className="aurora grid min-h-dvh place-items-center px-5 py-16">
         <div className="max-w-md text-center">
-          <BrandMark idPrefix="notfound" className="mx-auto size-20" />
+          <BrandMark className="mx-auto size-20" />
           <h1 className="mt-8 text-3xl font-semibold tracking-tight text-fg">Nie ma takiej strony</h1>
           <p className="mt-3 text-muted" lang="en">
             This page does not exist.

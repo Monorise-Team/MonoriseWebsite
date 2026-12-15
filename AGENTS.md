@@ -71,12 +71,13 @@ Strona wizytówka [monorise.studio](https://monorise.studio): po polsku pod `/`,
 
 ## Polecenia
 
-| Polecenie      | Co robi                                                                                    |
-| -------------- | ------------------------------------------------------------------------------------------ |
-| `pnpm install` | instaluje zależności (nowe wersje paczek dopiero 3 dni po publikacji: `minimumReleaseAge`) |
-| `pnpm dev`     | serwer deweloperski na http://localhost:3000                                               |
-| `pnpm check`   | formatowanie, lint, typy i build; musi przejść przed każdym pull requestem                 |
-| `pnpm format`  | formatuje pliki Prettierem                                                                 |
+| Polecenie         | Co robi                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------ |
+| `pnpm install`    | instaluje zależności (nowe wersje paczek dopiero 3 dni po publikacji: `minimumReleaseAge`) |
+| `pnpm dev`        | serwer deweloperski na http://localhost:3000                                               |
+| `pnpm check`      | formatowanie, lint, typy i build; musi przejść przed każdym pull requestem                 |
+| `pnpm format`     | formatuje pliki Prettierem                                                                 |
+| `pnpm icons:sync` | kopiuje znaki Monorise i ikony produktów z repozytorium MonoriseAssets                     |
 
 `pnpm install` instaluje też hooki Gita (husky): przed commitem lint, formatowanie i typy, przy commicie sprawdzenie wiadomości.
 
@@ -89,6 +90,7 @@ Strona wizytówka [monorise.studio](https://monorise.studio): po polsku pod `/`,
 - `src/components`: sekcje strony. Wszystkie są komponentami serwerowymi poza `reveal-observer.tsx`.
 - `src/lib`: adres strony i dane kontaktowe (`site.ts`), metadane, wspólne klasy przycisków i nagłówków.
 - `src/app/globals.css`: kolory, czcionki i animacje (`@theme`).
+- `public/icons/` i `src/app/icon.svg`: znaki Monorise oraz ikony produktów kopiowane z MonoriseAssets przez `pnpm icons:sync` (nie edytuj ręcznie; podgląd: https://monorise-team.github.io/monorise-assets/).
 
 ## Zasady
 

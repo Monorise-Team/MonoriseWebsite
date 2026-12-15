@@ -50,10 +50,8 @@ export function Hero({ dict }: { dict: Dictionary }) {
             className="absolute inset-[10%] rounded-full bg-[radial-gradient(circle,rgb(251_191_36/0.26),transparent_65%)] blur-2xl"
           />
           <BrandMark
-            idPrefix="hero"
-            animated
             title={hero.markLabel}
-            className="relative mx-auto w-full max-w-[20rem] drop-shadow-[0_30px_60px_rgb(99_102_241/0.28)]"
+            className="relative mx-auto h-auto w-full max-w-[20rem] drop-shadow-[0_30px_60px_rgb(99_102_241/0.28)]"
           />
         </div>
       </div>

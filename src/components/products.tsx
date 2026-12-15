@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Dictionary } from "@/content/types";
 import { cn, delay, eyebrow, sectionTitle } from "@/lib/ui";
 
@@ -34,12 +35,17 @@ export function Products({ dict }: { dict: Dictionary }) {
               )}
             >
               <div className="flex items-center gap-4">
-                <span
+                <Image
+                  src={`/icons/products/${product.slug}/${product.slug}-brand.svg`}
+                  alt=""
                   aria-hidden
-                  className="grid size-11 place-items-center rounded-xl border border-line-strong bg-ink font-mono text-lg font-bold text-accent"
-                >
-                  {product.name.charAt(0)}
-                </span>
+                  width={128}
+                  height={128}
+                  unoptimized
+                  draggable={false}
+                  decoding="async"
+                  className={cn("shrink-0", product.featured ? "size-12" : "size-11")}
+                />
                 <h3 className={cn("font-semibold tracking-tight text-fg", product.featured ? "text-2xl" : "text-xl")}>
                   {product.name}
                 </h3>

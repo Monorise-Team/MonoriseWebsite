@@ -2,6 +2,8 @@ export type Locale = "pl" | "en";
 
 export type ServiceKey = "web" | "desktop" | "api" | "design";
 
+export type ProductSlug = "timotime" | "kivotasks" | "hirahr" | "fynrafinance" | "avenmail";
+
 export type Dictionary = {
   locale: Locale;
   meta: {
@@ -55,7 +57,7 @@ export type Dictionary = {
     title: string;
     lead: string;
     platformsLabel: string;
-    items: { name: string; body: string; platforms: string[]; featured?: boolean }[];
+    items: { slug: ProductSlug; name: string; body: string; platforms: string[]; featured?: boolean }[];
   };
   technologies: {
     title: string;
