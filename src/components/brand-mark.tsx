@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 /**
- * Znak Monorise z repozytorium MonoriseIcons (`public/icons/monorise/monorise.svg`).
+ * Znak Monorise z repozytorium MonoriseAssets (`public/icons/monorise/monorise.svg`).
  */
 type BrandMarkProps = {
   className?: string;

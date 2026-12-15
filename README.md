@@ -21,7 +21,7 @@ pnpm check      # formatowanie, lint, typy, build
 
 ## Ikony
 
-Znaki marki i ikony produktów pochodzą z repozytorium MonoriseIcons. Kopiuje je polecenie `pnpm icons:sync` (z opcjonalną ścieżką do lokalnego katalogu `icons/`), więc nie edytuj ręcznie plików w `public/icons/` ani `src/app/icon.svg`. Podgląd wszystkich ikon jest pod adresem https://monorise-team.github.io/MonoriseIcons/. Workflow `sync-icons.yml` robi to codziennie sam: po zmianie w MonoriseIcons otwiera i scala pull request na `dev`.
+Znaki marki i ikony produktów pochodzą z repozytorium MonoriseAssets. Kopiuje je polecenie `pnpm icons:sync` (z opcjonalną ścieżką do lokalnego katalogu `icons/`), więc nie edytuj ręcznie plików w `public/icons/` ani `src/app/icon.svg`. Podgląd wszystkich ikon jest pod adresem https://monorise-team.github.io/monorise-assets/. Workflow `sync-icons.yml` robi to codziennie sam: po zmianie w MonoriseAssets otwiera i scala pull request na `dev`.
 
 ## Wdrożenia
 

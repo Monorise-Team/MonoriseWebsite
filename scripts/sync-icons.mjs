@@ -2,7 +2,7 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const REMOTE_BASE_URL = "https://raw.githubusercontent.com/Monorise-Team/MonoriseIcons/refs/heads/main/icons/";
+const REMOTE_BASE_URL = "https://raw.githubusercontent.com/Monorise-Team/MonoriseAssets/refs/heads/main/icons/";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = path.join(repoRoot, "public", "icons");
@@ -10,7 +10,7 @@ const faviconPath = path.join(repoRoot, "src", "app", "icon.svg");
 const sourceArg = process.argv[2];
 
 /**
- * Reads a UTF-8 file either from a local MonoriseIcons directory or from GitHub raw content.
+ * Reads a UTF-8 file either from a local MonoriseAssets directory or from GitHub raw content.
  * @param {string} relativePath
  */
 async function loadText(relativePath) {
