@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "monorise": {
+    "dark": "/icons/monorise/monorise.svg",
+    "light": "/icons/monorise/monorise-light.svg",
+    "mark": "/icons/monorise/monorise-mark.svg"
+  },
+  "products": [
+    {
+      "slug": "avenmail",
+      "name": "AvenMail",
+      "defaultTheme": "moonlight",
+      "icon": "/icons/products/avenmail/avenmail-brand.svg"
+    },
+    {
+      "slug": "fynrafinance",
+      "name": "FynraFinance",
+      "defaultTheme": "emerald",
+      "icon": "/icons/products/fynrafinance/fynrafinance-brand.svg"
+    },
+    {
+      "slug": "hirahr",
+      "name": "HiraHR",
+      "defaultTheme": "amethyst",
+      "icon": "/icons/products/hirahr/hirahr-brand.svg"
+    },
+    {
+      "slug": "kivotasks",
+      "name": "KivoTasks",
+      "defaultTheme": "ruby",
+      "icon": "/icons/products/kivotasks/kivotasks-brand.svg"
+    },
+    {
+      "slug": "timotime",
+      "name": "TimoTime",
+      "defaultTheme": "gold",
+      "icon": "/icons/products/timotime/timotime-brand.svg"
+    }
+  ]
+}

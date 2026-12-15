@@ -15,6 +15,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm build",
+    "icons:sync": "node scripts/sync-icons.mjs",
     "prepare": "husky"
   },
   "dependencies": {
